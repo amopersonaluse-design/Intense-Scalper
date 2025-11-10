@@ -1,0 +1,487 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 150vh;
+      background: url(images/robot.jpg) center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 30px;
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    /* MENU BUTTON */
+    .menu-btn { cursor: pointer; }
+    .menu-btn div {
+      width: 35px;
+      height: 2px;
+      background: #00aeff;
+      margin: 6px 0;
+      transition: 0.3s;
+    }
+
+    /* SLIDE-OUT MENU */
+    .side-menu {
+      position: fixed;
+      top: 0;
+      right: -260px;
+      width: 260px;
+      height: 100%;
+      backdrop-filter: blur(1px);
+      padding: 40px 30px;
+      transition: 0.4s ease;
+      z-index: 200;
+    }
+    .side-menu.active { right: 0; }
+    .side-menu a {
+      display: block;
+      margin-bottom: 25px;
+      font-size: 20px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    /* SOCIAL BUTTONS */
+    .content {
+      position: relative;
+      z-index: 10;
+      padding: 40px 30px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .socials { display: flex; gap: 15px; margin-bottom: 30px; }
+
+    .social-btn {
+      width: 50px;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #00aeff;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+
+    .social-btn:hover {
+      transform: scale(1.1);
+      background: transparent;
+    }
+
+    /* TEXT */
+    h1 {
+      font-size: 55px;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards;
+      text-align: center;
+    }
+
+    .ea { color: #00aeff; }
+
+    p.sub {
+      font-size: 22px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards 0.3s;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    /* BUTTONS */
+    .actions {
+      display: flex;
+      gap: 50px;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .btn {
+      padding: 18px 40px;
+      font-size: 18px;
+      font-weight: 600;
+      border-radius: 40px;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.25s;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards 0.5s;
+    }
+
+    .btn-primary { background: #00aeff; color: #fff; }
+    .btn-primary:hover { background: #161616; transform: scale(1.05); }
+
+    .btn-outline {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+    }
+    .btn-outline:hover { background: #00aeff; transform: scale(1.05); }
+
+    .bottom-fade {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 150px;
+      background: linear-gradient(to top, #000, transparent);
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 600px) {
+      h1 { font-size: 40px; }
+      p.sub { font-size: 18px; }
+      .btn { width: 100%; text-align: center; }
+      .menu-btn div { width: 26px; }
+    }
+
+.page {
+      background: black;
+      min-height: 100vh;
+      display: none;
+      flex-direction: column;
+      padding: 40px 20px;
+      position: relative;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .page.active {
+      display: flex;
+    }
+
+.page-1 {
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+    }   
+        
+p.sub2 {
+      font-size: 22px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards 0.3s;
+      margin-bottom: 40px;
+      color: #00aeff;
+      text-align: center;
+    }   
+    
+.description {
+      font-size: 22px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards 0.3s;
+      margin-bottom: 90px;
+      color: #fff;
+      line-height: 1.5;
+      opacity: 0.9;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    } 
+
+.hero-image {
+      text-align: center;
+      margin-bottom: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }    
+
+.page-2 {
+      max-width: 800px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .page-2.active {
+      display: flex;
+    }
+
+p.sub6 {
+      font-size: 22px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards 0.3s;
+      margin-bottom: 40px;
+      color: #fff;
+      text-align: center;
+    }   
+
+p.sub7 {
+      font-size: 22px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeUp 1s ease forwards 0.3s;
+      margin-bottom: 40px;
+      color: #000;
+      text-align: center;
+    }
+
+.hands-free-title {
+      font-size: 24px;
+      font-weight: 300;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+      opacity: 0.8;
+      text-align: center;
+    }
+
+    .hands-free-subtitle {
+      font-size: 20px;
+      margin-bottom: 40px;
+      color: #00aeff;
+      text-align: center;
+    }
+
+    .available-text {
+      font-size: 18px;
+      margin-bottom: 50px;
+      color: #00aeff;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+
+    .version-section {
+      margin-bottom: 60px;
+      text-align: center;
+    }
+
+    .version-title {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .version-subtitle {
+      font-size: 20px;
+      margin-bottom: 40px;
+      opacity: 0.7;
+      text-align: center;
+    }
+
+    .compatibility {
+      font-size: 33px;
+      margin-bottom: 40px;
+      opacity: 0.8;
+      text-align: center;
+    }
+
+    .pricing-container {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      margin-bottom: 60px;
+      width: 100%;
+      align-items: center;
+    }
+
+    .price-section {
+      text-align: center;
+      width: 100%;
+    }
+
+    .platform-name {
+      font-size: 30px;
+      color: #666;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      font-weight: 300;
+    }
+
+    .old-price {
+      font-size: 18px;
+      color: white;
+      text-decoration: line-through;
+      margin-bottom: 10px;
+    }
+
+    .new-price {
+      font-size: 32px;
+      color: #00aeff;
+      font-weight: 200;
+      margin-bottom: 30px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: #333;
+      margin: 0 auto 30px;
+    }   
+        
+.gadget {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+.compat {
+      font-size: 33px;
+      margin-bottom: 40px;
+      opacity: 0.8;
+      text-align: center;
+    }
+
+/* Paypal Button Styles */
+.paypal-form {
+  display: inline-block;
+}
+
+.paypal-form button {
+  padding: 18px 40px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s ease forwards;
+  background-color: #00aeff;
+  color: #fff;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.paypal-form button:hover {
+  background: #161616;
+  transform: scale(1.05);
+}
+
+.container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .label {
+            text-align: center;
+            font-size: 14px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #00aeff;
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .hero-text {
+            text-align: center;
+            font-size: 56px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: rgba(0, 0, 0, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 60px 40px;
+            text-align: center;
+            margin-top: 40px;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            background: rgba(255, 255, 255, 0.04);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon svg {
+            width: 64px;
+            height: 64px;
+            stroke: #00aeff;
+            fill: none;
+            stroke-width: 1.5;
+        }
+
+        .card-title {
+          color: #00aeff;
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 24px;
+        }
+
+        .card-description {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #888;
+            font-weight: 400;
+        }
+
+        @media (max-width: 768px) {
+            .hero-text {
+                font-size: 40px;
+            }
+
+            .card {
+                padding: 40px 30px;
+            }
+
+            .card-title {
+                font-size: 28px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text {
+                font-size: 32px;
+            }
+
+            .card-title {
+                font-size: 24px;
+            }
+
+            .card-description {
+                font-size: 15px;
+            }
+        }
+
